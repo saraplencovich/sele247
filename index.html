@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sele 24/7</title>
+<meta name="claude:search" content="Landing y app instalable de preguntas frecuentes para clientes de una asesora financiera. A la izquierda la marca con logo circular y la explicación, a la derecha un chat que responde con textos fijos, deriva las consultas personales y no da cotizaciones. Paleta petróleo, crema y magenta; funciona como app en el celular.">
+<meta name="theme-color" content="#0E4A5A">
+<meta name="description" content="Tus dudas frecuentes de inversión, respondidas a cualquier hora.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sele 24/7">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and trustworthy: a private line to your advisor
+   IDEA the advisor's own app: a members-only concierge chat
+   PICTURE the live chat itself, opened with the questions ready
+   COLOUR dark teal brand field, parchment chat, pale-sky bubbles, magenta accent
+   TYPE Montserrat 800 display + Montserrat text
+   LAYOUT laptop: teal brand column left, chat right; phone: slim brand bar, chat fills the screen */
+:root{color-scheme:light;--teal:#0E4A5A;--teal2:#0A3A47;--sky:#A9C3CD;--cer:#3C7EA1;--em:#3DDC97;--rose:#D41C7C;--pink:#FF9EC4;--van:#FFF2A6;--par:#FAF5EF;--ink:#0B0B0C;--mut:#55636A;--line:#E6DED3}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--par);color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif;overflow:hidden}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.app{height:100%;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr)}
+.brand{background:var(--teal);color:#fff;padding:clamp(28px,4vw,56px);padding-top:max(clamp(28px,4vw,56px),env(safe-area-inset-top));display:flex;flex-direction:column;gap:28px;overflow-y:auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo svg{width:64px;height:64px;flex:none;border-radius:16px}
+.logo b{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.logo span{display:block;font-size:13px;color:var(--sky);font-weight:600;margin-top:4px}
+.brand h1{margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.05;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+.brand h1 em{font-style:normal;color:var(--pink)}
+.brand p{margin:0;color:#D9E6EA;max-width:34ch}
+.how{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.how li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;font-size:15px;color:#E8F0F2}
+.how i{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--em)}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--rose);color:#fff;border:0;border-radius:999px;padding:14px 22px;font-weight:700;text-decoration:none;min-height:48px;align-self:flex-start}
+.wa svg{width:20px;height:20px}
+.brand small{margin-top:auto;font-size:12px;color:var(--sky);line-height:1.5}
+@media(max-width:820px){
+ .app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+ .brand{flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;padding-top:max(12px,env(safe-area-inset-top))}
+ .brand h1,.brand p,.how,.brand small{display:none}
+ .logo svg{width:44px;height:44px;border-radius:12px}
+ .logo b{font-size:20px}
+ .logo span{font-size:12px}
+ .wa{padding:10px 14px;min-height:44px;font-size:14px;align-self:center}
+ .wa .t-long{display:none}
+}
+@media(min-width:821px){.wa .t-short{display:none}}
+</style>
+<div class="app">
+  <header class="brand">
+    <div class="logo">
+      <svg viewBox="0 0 512 512" role="img" aria-label="Logo de Sele 24/7">
+        <rect width="512" height="512" rx="116" fill="#0A3A47"/>
+        <circle cx="256" cy="256" r="168" fill="none" stroke="#5E8592" stroke-width="22"/>
+        <path d="M 256 88 A 168 168 0 0 1 424 256" fill="none" stroke="#D41C7C" stroke-width="22" stroke-linecap="round"/>
+        <path transform="translate(149.29 371.44) scale(0.32983 -0.32983)" d="M315.5174506828528 -13.827769347496208Q229.6896813353566 -13.827769347496208 150.1722306525038 7.4135053110773885Q70.65477996965099 28.654779969650985 20.75796661608498 62.516691957511384L85.89681335356602 209.07056145675267Q133.1039453717754 178.51896813353565 194.75910470409713 159.46737481031866Q256.41426403641884 140.41578148710167 316.896813353566 140.41578148710167Q358.3444613050076 140.41578148710167 382.96471927162366 147.5534901365706Q407.58497723823973 154.69119878603948 419.06752655538696 167.53566009104705Q430.55007587253414 180.38012139605462 430.55007587253414 197.34522003034903Q430.55007587253414 221 408.92943854324733 234.9480273141123Q387.3088012139606 248.8960546282246 352.03300455235205 257.9476479514416Q316.75720789074353 266.9992412746586 274.5159332321699 275.96471927162366Q232.27465857359635 284.93019726858876 189.68854324734446 298.77503793626704Q147.10242792109256 312.6198786039454 111.82663125948406 335.1544006069803Q76.55083459787556 357.6889226100152 54.93019726858877 394.5682852807284Q33.30955993930198 431.4476479514416 33.30955993930198 487.4476479514416Q33.30955993930198 549.654779969651 67.63732928679818 600.9825493171472Q101.96509863429438 652.3103186646434 170.89643399089528 683.0690440060698Q239.8277693474962 713.8277693474962 343.4833080424886 713.8277693474962Q411.69044006069805 713.8277693474962 478.2078907435509 698.5174506828528Q544.7253414264037 683.2071320182094 596.6221547799696 652.5174506828528L536.1729893778452 506.34294385432474Q486.0349013657056 533.2738998482549 437.0694233687405 546.4290591805766Q388.1039453717754 559.5842185128984 341.79362670713203 559.5842185128984Q300.96661608497726 559.5842185128984 276.00151745068285 551.1016691957511Q251.03641881638848 542.6191198786039 240.05386949924127 528.5849772382397Q229.0713201820941 514.5508345978756 229.0713201820941 497.2754172989378Q229.0713201820941 474.3103186646434 250.69195751138088 460.7071320182094Q272.31259484066766 447.1039453717754 307.5883915022762 438.5523520485584Q342.8641881638847 430.0007587253414 385.4503034901366 421.22496206373296Q428.0364188163885 412.44916540212444 470.27769347496206 398.75948406676787Q512.5189681335356 385.06980273141124 547.7947647951441 362.69044006069805Q583.0705614567527 340.3110773899848 604.6911987860394 303.7765553869499Q626.3118361153263 267.24203338391504 626.3118361153263 212.24203338391501Q626.3118361153263 151.03490136570562 591.8289074355084 99.7071320182094Q557.3459787556905 48.3793626707132 488.60432473444615 17.275796661608496Q419.86267071320185 -13.827769347496208 315.5174506828528 -13.827769347496208Z" fill="#FAF5EF"/>
+      </svg>
+      <div><b>Sele 24/7</b><span>Solo para clientes de Sele</span></div>
+    </div>
+    <h1>Tus dudas de inversión, <em>respondidas a cualquier hora.</em></h1>
+    <p>Cómo abrir tu cuenta, ingresar o retirar plata, comprar dólar MEP o invertir en un fondo: está todo acá. Para tu caso puntual, Sele te responde por WhatsApp.</p>
+    <ul class="how">
+      <li><i>1</i><span>Tocá una pregunta o escribila con tus palabras.</span></li>
+      <li><i>2</i><span>Si no está en la lista, te respondo con la información de Sele.</span></li>
+      <li><i>3</i><span>Lo que depende de tu situación, lo charlás con Sele.</span></li>
+    </ul>
+    <a class="wa" id="wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><span class="t-long">Escribile a Sele</span><span class="t-short">Escribile</span></a>
+    <small>Contenido informativo. No constituye recomendación de inversión. No compartas datos personales por este chat.</small>
+  </header>
+
+<style>
+.chat{display:flex;flex-direction:column;height:100%;min-height:0;background:var(--par)}
+.top{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid var(--line);background:#fff}
+.top .dot{width:9px;height:9px;border-radius:50%;background:var(--em);flex:none}
+.top b{font-weight:700}
+.top span{color:var(--mut);font-size:13px}
+.reset{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;min-height:40px;color:var(--teal);font-weight:600}
+.log{flex:1;overflow-y:auto;padding:20px clamp(14px,3vw,40px);display:flex;flex-direction:column;gap:10px}
+.msg{max-width:min(620px,86%);padding:10px 14px;border-radius:16px;white-space:pre-line;font-size:15px;line-height:1.5;animation:pop .18s ease-out}
+.msg.b{background:#fff;align-self:flex-start;border-top-left-radius:4px;box-shadow:0 1px 0 rgba(14,74,90,.12)}
+.msg.u{background:var(--sky);align-self:flex-end;border-top-right-radius:4px}
+.msg.typing{color:var(--mut);font-style:italic}
+.msg.ai::after{content:'Respuesta generada con IA a partir de la información de Sele';display:block;margin-top:6px;font-size:12px;color:var(--mut);font-style:normal}
+.msg.warn{border-left:3px solid var(--rose);border-top-left-radius:0}
+.msg a{color:var(--rose);font-weight:700}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start;max-width:min(720px,100%)}
+.chip{border:1.5px solid var(--teal);color:var(--teal);background:#fff;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;font-weight:600;text-align:left}
+.chip:hover{background:var(--van)}
+.chip.sele{border-color:var(--rose);color:var(--rose)}
+.chip:disabled{opacity:.45;cursor:default}
+.inp{display:flex;gap:8px;padding:12px clamp(14px,3vw,40px);padding-bottom:max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+.inp input{flex:1;font:inherit;font-size:16px;padding:10px 16px;border-radius:999px;border:1px solid var(--sky);background:var(--par);color:var(--ink);min-height:46px}
+.inp button{border:0;border-radius:999px;background:var(--rose);color:#fff;padding:0 20px;min-height:46px;font-weight:700}
+.legal{display:none;margin:0;padding:0 16px 6px;font-size:11.5px;color:var(--mut);background:#fff;text-align:center}
+@media(max-width:820px){.top{display:none}.legal{display:block}}
+</style>
+  <main class="chat" aria-label="Chat de preguntas frecuentes">
+    <div class="top"><span class="dot" aria-hidden="true"></span><div><b>Asistente de Sele</b><br><span>Responde al instante · Sele responde por WhatsApp</span></div><button class="reset" id="reset">Reiniciar</button></div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <form class="inp" id="f">
+      <input id="q" autocomplete="off" placeholder="Escribí tu pregunta…" aria-label="Escribí tu pregunta">
+      <button type="submit">Enviar</button>
+    </form>
+    <p class="legal">Contenido informativo. No constituye recomendación de inversión. No compartas datos personales.</p>
+  </main>
+</div>
+
+<script>
+{
+// Link del Apps Script (termina en /exec): de ahí salen las preguntas de la planilla y la IA.
+const BOT_URL='https://script.google.com/macros/s/AKfycbzgOgYvvPPcPDOjxOyhlAWfZcoDXJaSlnj9-tRZNlxpaEi7DRWEUYOgpLl8WrHx9dem2A/exec';
+// WhatsApp de Sele: código de país + área + número, sin + ni espacios (ej: 5491112345678). Vacío = el botón muestra el aviso en el chat.
+const WA_NUMERO='';
+// Preguntas de respaldo: se usan solo si no se puede leer la planilla.
+let FAQ=[{"q": "¿Cómo abro mi cuenta comitente?", "k": ["abrir", "abro", "abrir cuenta", "abrir una cuenta", "cuenta comitente", "requisitos", "documentos", "alta", "crear cuenta"], "a": "En INVIU: descargá la app, ingresá el alias de Sele como tu asesora y creá tu cuenta. Te llega un mail para confirmar tus datos; después escaneás el DNI de los dos lados, te sacás una selfie y completás tus datos.\n\nEn BALANZ: descargá la app y tocá \"Abrir cuenta\". Ingresá tu nombre y mail (si ya me tenés como asesora, activá esa opción). Seguís el proceso desde el mail: DNI, selfie, datos de contacto, laborales y fiscales, y aceptás los términos. Balanz revisa todo y te confirma por mail.\n\nPaso a paso (INVIU): https://www.youtube.com/watch?v=t4T3ffGdlOc"}, {"q": "Ya abrí mi cuenta en Balanz, ¿qué hago ahora?", "k": ["primeros pasos", "ya abri", "ya tengo cuenta", "que hago ahora", "empezar", "usuario", "contraseña", "test del inversor"], "a": "Antes de invertir hay que completar estos pasos, desde la web o la app:\n1. Crear tu usuario y contraseña\n2. Registrar tu celular\n3. Generar tu código de operación\n4. Hacer el test del inversor\n5. Vincular tu cuenta bancaria\n6. Transferir plata para empezar\n\nSi te trabás en alguno, escribime."}, {"q": "¿Cómo ingreso plata a mi cuenta?", "k": ["ingresar", "ingreso", "depositar", "deposito", "transferir", "transfiero", "cargar plata", "fondear", "vincular", "homebanking", "cuenta bancaria"], "a": "En INVIU: tocá \"Ingresar dinero\" en el inicio de la app, copiá el alias o CBU (en pesos o en dólares) y transferí desde una cuenta bancaria a tu nombre.\n\nEn BALANZ: primero vinculá tu cuenta bancaria (Perfil → Configuración de cuenta → Nueva cuenta) y agregá a Balanz como destinatario en tu homebanking. Los datos para transferir los ves en la app.\n\nLa cuenta desde la que transferís tiene que estar a tu nombre.\n\nPaso a paso (INVIU): https://www.youtube.com/watch?v=jx2HOv-TMRE"}, {"q": "¿Cómo retiro plata?", "k": ["retirar", "retiro", "sacar plata", "extraer", "cuenta destino", "cuenta nueva", "saco plata", "sacar mi plata", "saco mi plata"], "a": "En INVIU: tocá \"Retirar dinero\", elegí la moneda y la cuenta bancaria, y poné el monto. Si es una cuenta nueva, elegí \"Retirar a una cuenta nueva\": la tienen que validar, así que la podés usar recién a las 24 horas.\n\nEn BALANZ: podés pedir una transferencia bancaria de tu saldo disponible cuando quieras, a una cuenta bancaria a tu nombre. También podés pedir un cheque. Si la plata está en un fondo, primero rescatala."}, {"q": "¿Cómo doy conformidad a una orden que cargó Sele? (Balanz)", "k": ["conformidad", "confirmar orden", "confirmar ordenes", "orden cargada", "ordenes", "aprobar orden"], "a": "Cuando cargo una orden, te llega una notificación (por eso es importante tenerlas activadas). Entrá a la app → \"Conformidad de órdenes\", elegí la operación (o todas juntas) e ingresá tu código de operación. ¡Listo!"}, {"q": "¿Cómo creo mi código de operación? (Balanz)", "k": ["codigo de operacion", "codigo", "crear codigo", "generar codigo"], "a": "Perfil → Configuración de cuenta → Código de operación. Elegí un código de 4 dígitos, repetilo y poné tu clave de Balanz. Te llega un código de verificación: lo ingresás y listo."}, {"q": "¿Cómo activo las notificaciones? (Balanz)", "k": ["notificaciones", "notificacion", "avisos", "alertas"], "a": "Entrá a tu perfil (desde la foto o el ícono que está junto a tu nombre) → Configuración → \"Configurar notificaciones\", y activá las que quieras recibir."}, {"q": "¿Cómo invierto en un FCI?", "k": ["invertir en fci", "invierto en fci", "suscribir", "suscribo", "entrar a un fondo", "meter en un fondo", "invierto", "invertir", "como invierto en un fci", "invertir en un fci"], "a": "Mirá el paso a paso según tu app:\nINVIU: https://www.youtube.com/watch?v=34TKoA4MfM4\nBALANZ: https://www.youtube.com/watch?v=olT8KcsCMzw\n\nQué fondo te conviene depende de tu perfil: eso lo charlamos."}, {"q": "¿Cómo rescato plata de un FCI? (Balanz)", "k": ["rescatar", "rescato", "rescate", "sacar de un fondo", "salir del fondo", "saco plata de un fondo", "sacar plata de un fondo", "saco de un fondo", "saco plata del fondo"], "a": "Entrá a balanz.com → \"Cartera\" en el menú de la izquierda → en \"Mis instrumentos\" tocá el fondo → \"Rescatar\". Elegí si querés la plata en tu cuenta comitente o en tu cuenta bancaria."}, {"q": "¿Cómo compro dólar MEP?", "k": ["comprar mep", "compro mep", "comprar dolar", "compro dolares", "comprar dolares", "como compro dolar"], "a": "En INVIU: Mercado → \"Dólar MEP en un click\", elegí cuántos pesos querés invertir y tocá \"Enviar orden\". Los dólares se acreditan en tu cuenta.\nPaso a paso: https://www.youtube.com/watch?v=fuQuhjg8QCk\n\nEn BALANZ: desde el banner \"Dólar MEP Balanz\" en la plataforma."}, {"q": "¿Cómo compro CEDEARs, acciones o bonos?", "k": ["cedear", "cedears", "acciones", "accion", "bonos", "bono", "comprar acciones", "comprar bonos", "comprar cedears"], "a": "CEDEARs: INVIU https://www.youtube.com/watch?v=1BxXbOabxCA · BALANZ https://www.youtube.com/watch?v=w3Ldre7Metc\nAcciones (BALANZ): https://www.youtube.com/watch?v=q7hTJH__1Vk\nBonos: INVIU https://www.youtube.com/watch?v=mgd3cfGuf7Q · BALANZ https://www.youtube.com/watch?v=ULZ63tXvVys"}, {"q": "¿Qué es una caución colocadora y cómo la hago?", "k": ["caucion", "cauciones", "caucion colocadora", "plazo fijo de la bolsa"], "a": "Es como un \"plazo fijo\" de la bolsa: ponés tu plata a un plazo corto a cambio de una tasa.\n\nPaso a paso (BALANZ): https://www.youtube.com/watch?v=K5LP6LwwIq4"}, {"q": "¿Cómo abro una cuenta internacional?", "k": ["internacional", "cuenta internacional", "abrir cuenta internacional", "abro una cuenta internacional", "cuenta afuera", "cuenta en el exterior"], "a": "En INVIU, una vez que tenés tu cuenta local, la abrís desde la app: https://www.youtube.com/watch?v=PQJ4CyuIVBY\n\nEn BALANZ, entrá a balanzinternational.com → \"Abrir cuenta\", completá el formulario y seguí desde la app (te piden pasaporte y selfie)."}, {"q": "¿Qué es un FCI?", "k": ["que es un fci", "fci", "fondo comun", "money market", "cuotapartes"], "a": "Un FCI (Fondo Común de Inversión) es una \"bolsa\" donde muchas personas ponen su plata y un equipo profesional la invierte en distintos activos.\n\nVos comprás cuotapartes del fondo. Hay fondos más tranquilos (como los money market, que se usan casi como una cuenta remunerada) y otros con más riesgo. Cuál te sirve depende de tu perfil, y eso lo vemos juntos."}, {"q": "¿Qué es el dólar MEP?", "k": ["que es el mep", "que es el dolar mep", "mep", "dolar bolsa"], "a": "El dólar MEP es una forma legal de comprar dólares a través de la bolsa: comprás un bono en pesos y lo vendés en dólares. Al final tenés dólares en tu cuenta.\n\nSe hace desde tu cuenta comitente. Si querés hacerlo por primera vez, te acompaño paso a paso."}, {"q": "¿Cómo ingreso dólares desde el exterior? (Inviu)", "k": ["desde el exterior", "ingresar dolares del exterior", "traer dolares", "cable", "ccl", "dolar cable", "cuenta del exterior", "traigo dolares", "dolares del exterior", "traer dolares del exterior", "ingresar dolares desde afuera"], "a": "Transferí desde tu cuenta del exterior a la cuenta de Inviu en JP Morgan (pedile los datos a Sele) y poné en la referencia tu nombre completo y tu número de cuenta comitente. Se acredita en hasta 24 horas hábiles.\n\nLos dólares llegan como \"cable\". Para pasarlos a dólares locales o a pesos: en Mercado → Bonos, comprá AL30C y vendé en AL30D (si querés dólares) o en AL30 (si querés pesos). Todo con plazo contado inmediato (en la app: \"ver más opciones\" → \"Hoy\")."}, {"q": "¿Cómo envío dólares al exterior? (Inviu)", "k": ["enviar dolares", "mandar dolares", "al exterior", "sacar dolares afuera", "girar dolares", "egresar al exterior"], "a": "En Mercado → Bonos, comprá AL30 (si partís de pesos) o AL30D (si partís de dólares) y vendé en AL30C, todo con plazo contado inmediato. Cuando se acrediten, escribí a soporte@inviu.com.ar pidiendo el retiro a tu cuenta bancaria del exterior (tiene que estar a tu nombre)."}, {"q": "¿Cómo paso plata a mi cuenta de Interactive Brokers? (Inviu)", "k": ["interactive brokers", "ibkr", "fondear internacional", "etf", "etfs", "acciones de afuera", "acciones de eeuu", "fondeo", "fondear", "pasar plata a ibkr", "transferir a ibkr"], "a": "Desde el inicio de la app: pestaña \"Internacional\" → \"Transferir\" → elegí la moneda y el monto. Dejá el saldo disponible en tu cuenta hasta que se confirme (puede tardar hasta 3 días hábiles).\n\nPara comprar acciones o ETFs de afuera: Mercado → pestaña \"Internacional\" → elegí el activo → \"Comprar\"."}, {"q": "¿Cómo vendo dólar MEP? (Inviu)", "k": ["vender mep", "vendo mep", "vender dolares", "vendo dolares", "pasar dolares a pesos"], "a": "En Mercado → Bonos, comprá con tus dólares la especie \"D\" (por ejemplo GD30D) y vendé en la especie en pesos (GD30), las dos con plazo contado inmediato. No te olvides de cambiar el plazo a \"Hoy\" en \"ver más opciones\"."}, {"q": "¿Qué operaciones puedo hacer?", "k": ["tipos de operaciones", "operaciones", "que puedo hacer", "operar", "como opero"], "a": "• Comprar: acciones, CEDEARs, bonos, obligaciones negociables o letras. En Balanz: Mercado → elegís el tipo → buscás el activo → \"Comprar\" → elegís el plazo (contado inmediato o 24 h) y cuánto (en plata o en nominales) → confirmás con tu código de operación.\n• Suscribir: es entrar a un fondo común de inversión.\nINVIU: https://www.youtube.com/watch?v=34TKoA4MfM4\nBALANZ: https://www.youtube.com/watch?v=olT8KcsCMzw\n• Rescatar: es sacar tu plata de un fondo. En Balanz: Cartera → Mis instrumentos → el fondo → \"Rescatar\"."}, {"q": "¿Puedo tener una cuenta con cotitular? (Inviu)", "k": ["cotitular", "cotitulares", "co-titular", "dos titulares", "cuenta compartida", "cuenta conjunta", "agregar titular"], "a": "Sí. Al crear la cuenta en la app, elegí la opción de cuenta con más de un titular e ingresá el alias de Sele. Confirmás tus datos por mail, escaneás tu DNI, te sacás una selfie, y después cargás los datos y la foto del DNI de tu cotitular."}, {"q": "¿Cómo paso acciones de Interactive Brokers a CEDEARs? (Inviu)", "k": ["transferir acciones", "transferencia de titulos", "pasar acciones", "transferencia de posiciones", "de ibkr a cedears", "mover titulos", "transfiero acciones", "acciones de ibkr", "ibkr", "interactive brokers", "paso acciones"], "a": "Se hace desde Interactive Brokers con una \"transferencia saliente de posiciones\". Para que no la rechacen:\n• las acciones tienen que estar liquidadas (48 horas hábiles después de la compra);\n• si ingresaste plata, tiene que haber pasado 72 horas hábiles en la cuenta;\n• la cantidad tiene que ser un número entero;\n• tiene que quedarte saldo para cubrir los gastos de la cuenta.\n\nComo lleva varios pasos y datos del destino, hacelo con Sele."}];
+const ADVICE=['conviene','convendria','me conviene','que compro','que vendo','compro o','vendo o','en que invierto','donde invierto','que hago con','recomendas','me recomendas','recomendame','es buen momento','mejor inversion','deberia comprar','deberia vender','deberia invertir','vale la pena'];
+const COST=['cobras','cuanto cobra','honorarios','tarifa','cuanto sale','cuanto cuesta'];
+const QUOTES=['a cuanto','cotiza','cotizacion','precio del','cuanto esta','que tasa','tasa de hoy','cuanto paga','cuanto rinde'];
+const STOP=['que','como','para','necesito','puedo','tengo','hacer','sobre','cual','cuando','donde','esto','este','esta','una','uno','los','las','del','con','por','mis','tus','sus','hay','son','ser'];
+const SELE='Hablar con Sele';
+let ultima='',cargado=false;
+const $=s=>document.querySelector(s);
+const log=$('#log');
+const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[¿?¡!.,;:()"]/g,' ').replace(/\s+/g,' ').trim();
+const has=(t,list)=>list.some(w=>t.includes(' '+norm(w)+' '));
+const auto=q=>norm(q).split(' ').filter(w=>w.length>=4&&!STOP.includes(w));
+function prep(list){return list.map(x=>({q:x.q,a:x.a,k:(x.k||[]).map(norm).filter(Boolean),w:auto(x.q)}))}
+FAQ=prep(FAQ);
+function bubble(txt,who,cls=''){
+  const d=document.createElement('div');d.className='msg '+who+' '+cls;
+  String(txt).split(/(https?:\/\/[^\s]+)/g).forEach((part,i)=>{
+    if(i%2){const a=document.createElement('a');const url=part.replace(/[).,;:]+$/,'');a.href=url;a.textContent=url.includes('youtube.com')?'Ver video ▶':url;a.target='_blank';a.rel='noopener';d.appendChild(a);if(url!==part)d.appendChild(document.createTextNode(part.slice(url.length)))}
+    else d.appendChild(document.createTextNode(part));
+  });
+  log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function chips(opts){
+  log.querySelectorAll('.chips button').forEach(b=>b.disabled=true);
+  const w=document.createElement('div');w.className='chips';
+  opts.forEach(o=>{const b=document.createElement('button');b.className='chip'+(o.l===SELE?' sele':'');b.textContent=o.l;b.onclick=()=>{bubble(o.l,'u');setTimeout(o.f,250)};w.appendChild(b)});
+  log.appendChild(w);log.scrollTop=log.scrollHeight;
+}
+const tail=()=>chips([{l:'Volver al menú',f:menu},{l:SELE,f:sele}]);
+function menu(){bubble('Estas son las preguntas que puedo responderte. Tocá una o escribime:','b');chips([...FAQ.map(x=>({l:x.q,f:()=>answer(x)})),{l:SELE,f:sele}])}
+function answer(x){ultima=x.q;bubble(x.a,'b');tail()}
+function sele(){bubble('Para eso escribile a Sele directo por su WhatsApp. Contale tu consulta y te responde ella (lunes a viernes de 10 a 18).','b','warn');chips([{l:'Volver al menú',f:menu}])}
+function buscar(t){
+  let best=null,score=0;
+  FAQ.forEach(x=>{
+    let s=0;
+    x.k.forEach(k=>{if(t.includes(' '+k))s+=1+k.split(' ').length});
+    x.w.forEach(w=>{if(t.includes(' '+w))s+=1});
+    if(s>score){score=s;best=x}
+  });
+  return score>=2?best:null;
+}
+function ask(raw){
+  const t=' '+norm(raw)+' ';
+  if(has(t,ADVICE)){bubble('Esa es una muy buena pregunta, pero la respuesta depende de tu situación: tus objetivos, tus plazos y tu perfil. Por eso no la respondo por acá: lo charlamos con Sele para verlo en tu caso.','b','warn');return chips([{l:SELE,f:sele},{l:'Volver al menú',f:menu}])}
+  if(has(t,COST)){bubble('Eso lo charlás directo con Sele, que te explica todo según lo que necesites.','b','warn');return chips([{l:SELE,f:sele},{l:'Volver al menú',f:menu}])}
+  if(has(t,QUOTES)){bubble('No paso cotizaciones ni tasas por acá porque cambian todo el tiempo y te podría dar un dato viejo. Las ves actualizadas en tu app, en la sección de mercado.','b','warn');return tail()}
+  const x=buscar(t);
+  if(x)return answer(x);
+  if(BOT_URL)return ia(raw);
+  noSe();
+}
+function noSe(){
+  bubble('Esa pregunta no la tengo guardada todavía. Elegí una de estas preguntas o escribile directo a Sele por WhatsApp.','b');
+  chips([...FAQ.map(x=>({l:x.q,f:()=>answer(x)})),{l:SELE,f:sele}]);
+}
+async function ia(raw){
+  log.querySelectorAll('.chips button').forEach(b=>b.disabled=true);
+  const d=bubble('Escribiendo…','b','typing');
+  try{
+    const r=await fetch(BOT_URL,{method:'POST',body:JSON.stringify({pregunta:raw})});
+    const j=await r.json();
+    d.remove();
+    if(!j.respuesta){
+      if(j.error==='limite'){bubble('Estoy con muchas consultas en este momento. Probá de nuevo en un rato o escribile a Sele por WhatsApp.','b');return tail()}
+      return noSe();
+    }
+    bubble(j.respuesta,'b','ai');tail();
+  }catch(e){d.remove();noSe()}
+}
+async function cargar(){
+  if(cargado||!BOT_URL){cargado=true;return}
+  try{
+    const r=await fetch(BOT_URL);
+    const j=await r.json();
+    if(j.preguntas&&j.preguntas.length)FAQ=prep(j.preguntas);
+  }catch(e){}
+  cargado=true;
+}
+async function start(){
+  log.innerHTML='';
+  bubble('¡Hola! Soy el asistente de Sele 24/7 👋\nTe respondo las preguntas frecuentes a cualquier hora. Para tu caso puntual, Sele te responde por WhatsApp.','b');
+  if(!cargado){const d=bubble('Cargando preguntas…','b','typing');await cargar();d.remove()}
+  menu();
+  log.scrollTop=0;
+}
+const wa=$('#wa');
+if(WA_NUMERO){wa.href='https://wa.me/'+WA_NUMERO+'?text='+encodeURIComponent('Hola Sele, tengo una consulta.');wa.target='_blank';wa.rel='noopener'}
+else wa.addEventListener('click',e=>{e.preventDefault();bubble(SELE,'u');setTimeout(sele,250)});
+$('#f').addEventListener('submit',e=>{e.preventDefault();const v=$('#q').value.trim();if(!v)return;bubble(v,'u');ultima=v;$('#q').value='';setTimeout(()=>ask(v),300)});
+$('#reset').addEventListener('click',start);
+start();
+try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+}
+</script>
+</body>
+</html>
